@@ -11,8 +11,14 @@ HR and talent acquisition resources by Kevin Nguyen.
 
 ## Connect
 
+- Website / bio hub: https://kevinnguyenhr.pages.dev
+- HR library (Netlify): https://kevinnguyenhr.netlify.app
 - LinkedIn: https://www.linkedin.com/in/kevinnguyen247/
 - YouTube: https://www.youtube.com/@kevinnguyen247
+- X: https://x.com/kevinnguyen247
+- DEV.to: https://dev.to/kevinnguyen247
+- Hashnode: https://hashnode.com/@kevinnguyen247
+- Spotify show: https://open.spotify.com/show/3KyyG9b8L9E1f7HcQzJk4R
 - Reddit: https://www.reddit.com/user/Medium-Egg8670/
 - GitHub profile: https://github.com/kevinnguyenhr
 
