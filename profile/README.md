@@ -18,7 +18,8 @@ HR and talent acquisition resources by Kevin Nguyen.
 - X: https://x.com/kevinnguyen247
 - DEV.to: https://dev.to/kevinnguyen247
 - Hashnode: https://hashnode.com/@kevinnguyen247
-- Spotify show: https://open.spotify.com/show/3KyyG9b8L9E1f7HcQzJk4R
+- Medium: https://medium.com/@kevinnguyen247
+- Spotify show: https://open.spotify.com/show/3KyyGzuFxXq9ijYVKRpHQB
 - Reddit: https://www.reddit.com/user/Medium-Egg8670/
 - GitHub profile: https://github.com/kevinnguyenhr
 
